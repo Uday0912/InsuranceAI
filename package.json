@@ -1,0 +1,20 @@
+{
+  "name": "insureai",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "install:all": "npm --prefix client install && npm --prefix server install && pip install -r ml-service/requirements.txt",
+    "dev": "concurrently \"npm:client\" \"npm:server\" \"npm:ml\"",
+    "client": "npm --prefix client run dev",
+    "server": "npm --prefix server run dev",
+    "ml": "cd ml-service && python app.py"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
+
+
+
+
